@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="tabs">
+        <button class="active" data-category="nature">Nature</button>
+        <button data-category="beauty">Beauty</button>
+        <button data-category="technology">Technology</button>
+        <button data-category="cars">Cars</button>
+        <button data-category="plant">Plant</button>
+        <button data-category="animal">Animal</button>
+        <button data-category="night">Night</button>
+        <button data-category="architecture">Architecture</button>
+    </nav>
+
+    <div class="gallery-container" id="gallery">
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="Zoomed view">
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
